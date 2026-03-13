@@ -1,0 +1,9 @@
+{
+  "total_samples": 4505,
+  "sequence_length": 256,
+  "stride": 64,
+  "total_tokens": 288570,
+  "vocab_size": 6261,
+  "unk_ratio": 0.006653498284644973,
+  "avg_samples_per_sequence": 2.0
+}
